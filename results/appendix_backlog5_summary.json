@@ -1,0 +1,141 @@
+{
+  "note": "补充实验：未调整监听队列（LISTEN_BACKLOG=5）的每请求新建连接基线；主对比中监听队列固定为 128。",
+  "levels": [
+    10,
+    25,
+    50,
+    100,
+    200,
+    300
+  ],
+  "ramp_seconds": 5,
+  "duration_seconds": 30,
+  "rows": [
+    {
+      "mode": "baseline_backlog5",
+      "threads": 10,
+      "requests": 1421,
+      "seconds": 29.9,
+      "tps": 47.5,
+      "avg_ms": 194.7,
+      "p90_ms": 263.0,
+      "p95_ms": 283.0,
+      "p99_ms": 333.0,
+      "max_ms": 414,
+      "errors": 0,
+      "error_rate": 0.0,
+      "top_errors": []
+    },
+    {
+      "mode": "baseline_backlog5",
+      "threads": 25,
+      "requests": 1373,
+      "seconds": 30.0,
+      "tps": 45.8,
+      "avg_ms": 503.0,
+      "p90_ms": 703.8,
+      "p95_ms": 770.4,
+      "p99_ms": 863.1,
+      "max_ms": 1010,
+      "errors": 0,
+      "error_rate": 0.0,
+      "top_errors": []
+    },
+    {
+      "mode": "baseline_backlog5",
+      "threads": 50,
+      "requests": 13520,
+      "seconds": 30.0,
+      "tps": 450.3,
+      "avg_ms": 101.1,
+      "p90_ms": 3.0,
+      "p95_ms": 978.0,
+      "p99_ms": 1582.0,
+      "max_ms": 3828,
+      "errors": 12234,
+      "error_rate": 90.49,
+      "top_errors": [
+        {
+          "message": "Non HTTP response message: Connect to 127.0.0.1:18080 [/127.0.0.1] failed: Connection refused: connect",
+          "count": 6117
+        },
+        {
+          "message": "Test failed: text expected to contain /\"code\": 0/",
+          "count": 6117
+        }
+      ]
+    },
+    {
+      "mode": "baseline_backlog5",
+      "threads": 100,
+      "requests": 178605,
+      "seconds": 30.1,
+      "tps": 5925.8,
+      "avg_ms": 11.9,
+      "p90_ms": 1.0,
+      "p95_ms": 1.0,
+      "p99_ms": 2.0,
+      "max_ms": 10394,
+      "errors": 177611,
+      "error_rate": 99.44,
+      "top_errors": [
+        {
+          "message": "Non HTTP response message: Connect to 127.0.0.1:18080 [/127.0.0.1] failed: Connection refused: connect",
+          "count": 88806
+        },
+        {
+          "message": "Test failed: text expected to contain /\"code\": 0/",
+          "count": 88805
+        }
+      ]
+    },
+    {
+      "mode": "baseline_backlog5",
+      "threads": 200,
+      "requests": 194990,
+      "seconds": 30.1,
+      "tps": 6470.1,
+      "avg_ms": 11.4,
+      "p90_ms": 1.0,
+      "p95_ms": 2.0,
+      "p99_ms": 3.0,
+      "max_ms": 10713,
+      "errors": 194086,
+      "error_rate": 99.54,
+      "top_errors": [
+        {
+          "message": "Non HTTP response message: Connect to 127.0.0.1:18080 [/127.0.0.1] failed: Connection refused: connect",
+          "count": 97070
+        },
+        {
+          "message": "Test failed: text expected to contain /\"code\": 0/",
+          "count": 97016
+        }
+      ]
+    },
+    {
+      "mode": "baseline_backlog5",
+      "threads": 300,
+      "requests": 68153,
+      "seconds": 29.9,
+      "tps": 2280.7,
+      "avg_ms": 31.4,
+      "p90_ms": 2.0,
+      "p95_ms": 3.0,
+      "p99_ms": 913.8,
+      "max_ms": 12055,
+      "errors": 67449,
+      "error_rate": 98.97,
+      "top_errors": [
+        {
+          "message": "Non HTTP response message: Connect to 127.0.0.1:18080 [/127.0.0.1] failed: Connection refused: connect",
+          "count": 33778
+        },
+        {
+          "message": "Test failed: text expected to contain /\"code\": 0/",
+          "count": 33671
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "trim_phone": false,
+  "refund_points": false,
+  "lost_update": false,
+  "redeem_idempotent": false,
+  "utc_time": false,
+  "level_cache": false
+}

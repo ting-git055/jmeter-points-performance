@@ -1,0 +1,232 @@
+{
+  "generated_at": "2026-12-14T15:04:49Z",
+  "scenario": "POST /api/login + GET /api/points",
+  "levels": [
+    10,
+    25,
+    50,
+    100,
+    200,
+    300
+  ],
+  "baseline": [
+    {
+      "mode": "baseline",
+      "threads": 10,
+      "requests": 1373,
+      "seconds": 29.9,
+      "tps": 45.9,
+      "avg_ms": 201.5,
+      "p90_ms": 280.0,
+      "p95_ms": 307.4,
+      "p99_ms": 368.8,
+      "max_ms": 424,
+      "errors": 0,
+      "error_rate": 0.0,
+      "top_errors": []
+    },
+    {
+      "mode": "baseline",
+      "threads": 25,
+      "requests": 1357,
+      "seconds": 29.9,
+      "tps": 45.4,
+      "avg_ms": 507.9,
+      "p90_ms": 728.4,
+      "p95_ms": 798.8,
+      "p99_ms": 920.8,
+      "max_ms": 1037,
+      "errors": 0,
+      "error_rate": 0.0,
+      "top_errors": []
+    },
+    {
+      "mode": "baseline",
+      "threads": 50,
+      "requests": 1303,
+      "seconds": 30.0,
+      "tps": 43.4,
+      "avg_ms": 1060.1,
+      "p90_ms": 1558.4,
+      "p95_ms": 1799.6,
+      "p99_ms": 2424.7,
+      "max_ms": 5790,
+      "errors": 0,
+      "error_rate": 0.0,
+      "top_errors": []
+    },
+    {
+      "mode": "baseline",
+      "threads": 100,
+      "requests": 1279,
+      "seconds": 30.2,
+      "tps": 42.4,
+      "avg_ms": 2174.3,
+      "p90_ms": 2981.0,
+      "p95_ms": 3901.8,
+      "p99_ms": 18925.4,
+      "max_ms": 25234,
+      "errors": 0,
+      "error_rate": 0.0,
+      "top_errors": []
+    },
+    {
+      "mode": "baseline",
+      "threads": 200,
+      "requests": 145043,
+      "seconds": 32.3,
+      "tps": 4489.5,
+      "avg_ms": 37.4,
+      "p90_ms": 1.0,
+      "p95_ms": 1.0,
+      "p99_ms": 3.0,
+      "max_ms": 28374,
+      "errors": 143898,
+      "error_rate": 99.21,
+      "top_errors": [
+        {
+          "message": "Non HTTP response message: Connect to 127.0.0.1:18080 [/127.0.0.1] failed: Connection refused: connect",
+          "count": 71950
+        },
+        {
+          "message": "Test failed: text expected to contain /\"code\": 0/",
+          "count": 71948
+        }
+      ]
+    },
+    {
+      "mode": "baseline",
+      "threads": 300,
+      "requests": 169890,
+      "seconds": 32.6,
+      "tps": 5210.4,
+      "avg_ms": 31.9,
+      "p90_ms": 2.0,
+      "p95_ms": 2.0,
+      "p99_ms": 4.0,
+      "max_ms": 30173,
+      "errors": 168928,
+      "error_rate": 99.43,
+      "top_errors": [
+        {
+          "message": "Non HTTP response message: Connect to 127.0.0.1:18080 [/127.0.0.1] failed: Connection refused: connect",
+          "count": 84492
+        },
+        {
+          "message": "Test failed: text expected to contain /\"code\": 0/",
+          "count": 84436
+        }
+      ]
+    }
+  ],
+  "optimized": [
+    {
+      "mode": "optimized",
+      "threads": 10,
+      "requests": 68266,
+      "seconds": 29.8,
+      "tps": 2290.3,
+      "avg_ms": 3.9,
+      "p90_ms": 6.0,
+      "p95_ms": 6.0,
+      "p99_ms": 8.0,
+      "max_ms": 40,
+      "errors": 0,
+      "error_rate": 0.0,
+      "top_errors": []
+    },
+    {
+      "mode": "optimized",
+      "threads": 25,
+      "requests": 65411,
+      "seconds": 29.8,
+      "tps": 2194.5,
+      "avg_ms": 10.4,
+      "p90_ms": 15.0,
+      "p95_ms": 17.0,
+      "p99_ms": 22.0,
+      "max_ms": 49,
+      "errors": 0,
+      "error_rate": 0.0,
+      "top_errors": []
+    },
+    {
+      "mode": "optimized",
+      "threads": 50,
+      "requests": 62928,
+      "seconds": 29.7,
+      "tps": 2116.6,
+      "avg_ms": 21.7,
+      "p90_ms": 32.0,
+      "p95_ms": 37.0,
+      "p99_ms": 53.0,
+      "max_ms": 204,
+      "errors": 0,
+      "error_rate": 0.0,
+      "top_errors": []
+    },
+    {
+      "mode": "optimized",
+      "threads": 100,
+      "requests": 46001,
+      "seconds": 29.7,
+      "tps": 1549.4,
+      "avg_ms": 59.4,
+      "p90_ms": 107.0,
+      "p95_ms": 138.0,
+      "p99_ms": 215.0,
+      "max_ms": 578,
+      "errors": 0,
+      "error_rate": 0.0,
+      "top_errors": []
+    },
+    {
+      "mode": "optimized",
+      "threads": 200,
+      "requests": 33560,
+      "seconds": 29.6,
+      "tps": 1132.0,
+      "avg_ms": 163.6,
+      "p90_ms": 282.0,
+      "p95_ms": 354.0,
+      "p99_ms": 663.0,
+      "max_ms": 9672,
+      "errors": 0,
+      "error_rate": 0.0,
+      "top_errors": []
+    },
+    {
+      "mode": "optimized",
+      "threads": 300,
+      "requests": 74399,
+      "seconds": 29.6,
+      "tps": 2514.2,
+      "avg_ms": 106.8,
+      "p90_ms": 253.0,
+      "p95_ms": 360.0,
+      "p99_ms": 690.0,
+      "max_ms": 23836,
+      "errors": 49154,
+      "error_rate": 66.07,
+      "top_errors": [
+        {
+          "message": "Test failed: text expected to contain /\"code\": 0/",
+          "count": 24608
+        },
+        {
+          "message": "Non HTTP response message: Connect to 127.0.0.1:18080 [/127.0.0.1] failed: Connection refused: connect",
+          "count": 24470
+        },
+        {
+          "message": "Internal Server Error",
+          "count": 76
+        }
+      ]
+    }
+  ],
+  "ramp_seconds": 5,
+  "duration_seconds": 30,
+  "host": "127.0.0.1",
+  "port": 18080,
+  "jmeter_home": "D:\\dsh_lab\\apache-jmeter-5.6.3"
+}

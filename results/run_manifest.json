@@ -1,0 +1,121 @@
+{
+  "started_at": "2026-12-14T14:57:33Z",
+  "host": "127.0.0.1",
+  "port": 18080,
+  "jmeter_home": "D:\\dsh_lab\\apache-jmeter-5.6.3",
+  "levels": [
+    10,
+    25,
+    50,
+    100,
+    200,
+    300
+  ],
+  "ramp_seconds": 5,
+  "duration_seconds": 30,
+  "modes": [
+    "baseline",
+    "optimized"
+  ],
+  "python": "3.11.8",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "runs": [
+    {
+      "mode": "baseline",
+      "threads": 10,
+      "jtl": "jtl\\baseline_10.jtl",
+      "jtl_bytes": 204714,
+      "jmeter_log": "logs\\jmeter_baseline_10.log",
+      "app_log": "logs\\app_baseline_10.log"
+    },
+    {
+      "mode": "baseline",
+      "threads": 25,
+      "jtl": "jtl\\baseline_25.jtl",
+      "jtl_bytes": 203366,
+      "jmeter_log": "logs\\jmeter_baseline_25.log",
+      "app_log": "logs\\app_baseline_25.log"
+    },
+    {
+      "mode": "baseline",
+      "threads": 50,
+      "jtl": "jtl\\baseline_50.jtl",
+      "jtl_bytes": 196707,
+      "jmeter_log": "logs\\jmeter_baseline_50.log",
+      "app_log": "logs\\app_baseline_50.log"
+    },
+    {
+      "mode": "baseline",
+      "threads": 100,
+      "jtl": "jtl\\baseline_100.jtl",
+      "jtl_bytes": 195475,
+      "jmeter_log": "logs\\jmeter_baseline_100.log",
+      "app_log": "logs\\app_baseline_100.log"
+    },
+    {
+      "mode": "baseline",
+      "threads": 200,
+      "jtl": "jtl\\baseline_200.jtl",
+      "jtl_bytes": 48665508,
+      "jmeter_log": "logs\\jmeter_baseline_200.log",
+      "app_log": "logs\\app_baseline_200.log"
+    },
+    {
+      "mode": "baseline",
+      "threads": 300,
+      "jtl": "jtl\\baseline_300.jtl",
+      "jtl_bytes": 57070700,
+      "jmeter_log": "logs\\jmeter_baseline_300.log",
+      "app_log": "logs\\app_baseline_300.log"
+    },
+    {
+      "mode": "optimized",
+      "threads": 10,
+      "jtl": "jtl\\optimized_10.jtl",
+      "jtl_bytes": 9939966,
+      "jmeter_log": "logs\\jmeter_optimized_10.log",
+      "app_log": "logs\\app_optimized_10.log"
+    },
+    {
+      "mode": "optimized",
+      "threads": 25,
+      "jtl": "jtl\\optimized_25.jtl",
+      "jtl_bytes": 9640235,
+      "jmeter_log": "logs\\jmeter_optimized_25.log",
+      "app_log": "logs\\app_optimized_25.log"
+    },
+    {
+      "mode": "optimized",
+      "threads": 50,
+      "jtl": "jtl\\optimized_50.jtl",
+      "jtl_bytes": 9337369,
+      "jmeter_log": "logs\\jmeter_optimized_50.log",
+      "app_log": "logs\\app_optimized_50.log"
+    },
+    {
+      "mode": "optimized",
+      "threads": 100,
+      "jtl": "jtl\\optimized_100.jtl",
+      "jtl_bytes": 6924928,
+      "jmeter_log": "logs\\jmeter_optimized_100.log",
+      "app_log": "logs\\app_optimized_100.log"
+    },
+    {
+      "mode": "optimized",
+      "threads": 200,
+      "jtl": "jtl\\optimized_200.jtl",
+      "jtl_bytes": 5106417,
+      "jmeter_log": "logs\\jmeter_optimized_200.log",
+      "app_log": "logs\\app_optimized_200.log"
+    },
+    {
+      "mode": "optimized",
+      "threads": 300,
+      "jtl": "jtl\\optimized_300.jtl",
+      "jtl_bytes": 20379726,
+      "jmeter_log": "logs\\jmeter_optimized_300.log",
+      "app_log": "logs\\app_optimized_300.log"
+    }
+  ],
+  "finished_at": "2026-12-14T15:04:45Z"
+}
